@@ -1,0 +1,11 @@
+[project]
+name = "qdrant-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastembed>=0.7.3",
+    "langchain-text-splitters>=0.3.11",
+    "qdrant-client>=1.15.1",
+]
